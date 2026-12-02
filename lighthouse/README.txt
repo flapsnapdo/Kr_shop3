@@ -1,0 +1,1 @@
+Сюда сохраните фактические Lighthouse Accessibility-отчёты для index.html, catalog.html и order.html (HTML или скриншоты PNG). Отчёты необходимо получить запуском Lighthouse в браузере; фиктивные результаты не добавляются.

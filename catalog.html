@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Меню кофейни Coffee Street Bar: кофе, чай, лимонады, десерты и выпечка с ценами." name="description"/>
+<title>Меню — Coffee Street Bar</title>
+<link href="images/logo.png" rel="icon" type="image/png"/>
+
+<link href="css/style.css" rel="stylesheet"/><link href="css/responsive.css" rel="stylesheet"/></head>
+<body><a class="skip-link" href="#main-content">Перейти к основному содержимому</a>
+<!-- Шапка: position: sticky — остаётся вверху при прокрутке -->
+<header class="site-header">
+<div class="site-header__inner">
+<a class="site-header__logo" href="index.html">
+<img alt="Логотип Coffee Street Bar" class="site-header__logo-image" height="48" src="images/logo.png" width="48"/>
+<span class="site-header__logo-text">Coffee<br/>Street Bar</span>
+</a>
+<button aria-controls="primary-navigation" aria-expanded="false" class="menu-toggle" type="button">Меню</button><nav aria-label="Основная навигация" class="site-nav site-nav--collapsible" id="primary-navigation">
+<ul class="site-nav__list">
+<li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
+<li class="site-nav__item"><a aria-current="page" class="site-nav__link site-nav__link--active" href="catalog.html">Меню</a></li>
+<li class="site-nav__item"><a class="site-nav__link" href="product.html">Напиток дня</a></li>
+<li class="site-nav__item"><a class="site-nav__link" href="order.html">Предзаказ</a></li>
+<li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Кофейни</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main-content" tabindex="-1">
+<!-- Хлебные крошки -->
+<nav aria-label="Хлебные крошки" class="breadcrumbs">
+<ol class="breadcrumbs__list">
+<li class="breadcrumbs__item"><a class="breadcrumbs__link" href="index.html">Главная</a></li>
+<li class="breadcrumbs__item"><span aria-current="page" class="breadcrumbs__current">Меню</span></li>
+</ol>
+</nav>
+<section class="section">
+<h1 class="section__title">Меню</h1>
+<p class="section__text">
+        Цены указаны за минимальный размер. Размер и молоко можно выбрать при предзаказе.
+      </p>
+</section>
+<!-- Сетка страницы меню: фильтры слева, товары справа -->
+<section class="catalog-layout">
+<!-- position: sticky — фильтры остаются на экране при прокрутке -->
+<aside class="catalog-filters">
+<h2 class="catalog-filters__title">Фильтры</h2>
+<form action="#" class="filters-form" method="get">
+<fieldset class="filters-form__group">
+<legend class="filters-form__legend">Категория</legend>
+<!-- Чекбоксы оформлены «таблетками», как категории в приложении -->
+<div class="filters-form__chips">
+<label class="filters-form__chip" for="cat-coffee"><input checked="" class="filters-form__chip-input" id="cat-coffee" name="category" type="checkbox" value="coffee"/> Кофе</label>
+<label class="filters-form__chip" for="cat-tea"><input class="filters-form__chip-input" id="cat-tea" name="category" type="checkbox" value="tea"/> Чай</label>
+<label class="filters-form__chip" for="cat-lemonade"><input class="filters-form__chip-input" id="cat-lemonade" name="category" type="checkbox" value="lemonade"/> Лимонады</label>
+<label class="filters-form__chip" for="cat-dessert"><input class="filters-form__chip-input" id="cat-dessert" name="category" type="checkbox" value="dessert"/> Десерты</label>
+<label class="filters-form__chip" for="cat-bakery"><input class="filters-form__chip-input" id="cat-bakery" name="category" type="checkbox" value="bakery"/> Выпечка</label>
+</div>
+</fieldset>
+<fieldset class="filters-form__group">
+<legend class="filters-form__legend">Размер</legend>
+<label class="filters-form__label" for="filter-size-s"><input id="filter-size-s" name="size" type="radio" value="S"/> S — 300 мл</label>
+<label class="filters-form__label" for="filter-size-m"><input id="filter-size-m" name="size" type="radio" value="M"/> M — 400 мл</label>
+<label class="filters-form__label" for="filter-size-l"><input id="filter-size-l" name="size" type="radio" value="L"/> L — 600 мл</label>
+</fieldset>
+<fieldset class="filters-form__group">
+<legend class="filters-form__legend">Цена, ₽</legend>
+<label class="filters-form__label" for="price-from">От</label>
+<input class="filters-form__input" id="price-from" min="0" name="price-from" placeholder="100" type="number"/>
+<label class="filters-form__label" for="price-to">До</label>
+<input class="filters-form__input" id="price-to" min="0" name="price-to" placeholder="300" type="number"/>
+</fieldset>
+<button class="button button--primary" type="submit">Применить</button>
+</form>
+</aside>
+<section class="catalog-products">
+<h2 class="catalog-products__title">Все позиции</h2>
+<div class="products-grid">
+<article class="product-card product-card--featured">
+<span class="product-card__badge product-card__badge--hit">Хит</span>
+<img alt="Капучино" class="product-card__image" height="240" loading="lazy" sizes="(max-width: 600px) 100vw, (max-width: 1023px) 50vw, 800px" src="images/cappuccino.jpg" srcset="images/cappuccino-480.webp 480w" width="320"/>
+<p class="product-card__category">Кофе</p>
+<h3 class="product-card__title">Капучино</h3>
+<p class="product-card__description">Классический кофе с молочной пенкой.</p>
+<p class="product-card__meta">Размеры: S · M · L</p>
+<p class="product-card__price">от 150 ₽</p>
+<a class="button button--secondary product-card__button" href="product.html">Подробнее</a>
+</article>
+<article class="product-card">
+<img alt="Латте" class="product-card__image" height="240" loading="lazy" sizes="(max-width: 600px) 100vw, (max-width: 1023px) 50vw, 800px" src="images/latte.jpg" srcset="images/latte-480.webp 480w" width="320"/>
+<p class="product-card__category">Кофе</p>
+<h3 class="product-card__title">Латте</h3>
+<p class="product-card__description">Мягкий кофейный напиток с большим количеством молока.</p>
+<p class="product-card__meta">Размеры: S · M · L</p>
+<p class="product-card__price">от 170 ₽</p>
+<a class="button button--secondary product-card__button" href="product.html">Подробнее</a>
+</article>
+<article class="product-card">
+<img alt="Американо" class="product-card__image" height="240" loading="lazy" sizes="(max-width: 600px) 100vw, (max-width: 1023px) 50vw, 800px" src="images/americano.jpg" srcset="images/americano-480.webp 480w" width="320"/>
+<p class="product-card__category">Кофе</p>
+<h3 class="product-card__title">Американо</h3>
+<p class="product-card__description">Крепкий чёрный кофе без молока.</p>
+<p class="product-card__meta">Размеры: S · M</p>
+<p class="product-card__price">от 130 ₽</p>
+<a class="button button--secondary product-card__button" href="product.html">Подробнее</a>
+</article>
+<article class="product-card">
+<span class="product-card__badge product-card__badge--new">Новинка</span>
+<img alt="Матча латте" class="product-card__image" height="240" loading="lazy" sizes="(max-width: 600px) 100vw, (max-width: 1023px) 50vw, 800px" src="images/matcha.jpg" srcset="images/matcha-480.webp 480w" width="320"/>
+<p class="product-card__category">Чай</p>
+<h3 class="product-card__title">Матча латте</h3>
+<p class="product-card__description">Нежный напиток на основе японского чая матча и молока.</p>
+<p class="product-card__meta">Размеры: S · M</p>
+<p class="product-card__price">от 210 ₽</p>
+<a class="button button--secondary product-card__button" href="product.html">Подробнее</a>
+</article>
+<article class="product-card">
+<img alt="Лимонад клубничный" class="product-card__image" height="240" loading="lazy" sizes="(max-width: 600px) 100vw, (max-width: 1023px) 50vw, 800px" src="images/lemonade.jpg" srcset="images/lemonade-480.webp 480w" width="320"/>
+<p class="product-card__category">Лимонады</p>
+<h3 class="product-card__title">Лимонад клубничный</h3>
+<p class="product-card__description">Освежающий лимонад с клубничным вкусом.</p>
+<p class="product-card__meta">Размеры: M · L</p>
+<p class="product-card__price">от 190 ₽</p>
+<a class="button button--secondary product-card__button" href="product.html">Подробнее</a>
+</article>
+<article class="product-card">
+<img alt="Круассан" class="product-card__image" height="240" loading="lazy" sizes="(max-width: 600px) 100vw, (max-width: 1023px) 50vw, 800px" src="images/croissant.jpg" srcset="images/croissant-480.webp 480w" width="320"/>
+<p class="product-card__category">Выпечка</p>
+<h3 class="product-card__title">Круассан</h3>
+<p class="product-card__description">Свежий классический круассан.</p>
+<p class="product-card__meta">Штучный товар</p>
+<p class="product-card__price">120 ₽</p>
+<a class="button button--secondary product-card__button" href="product.html">Подробнее</a>
+</article>
+<article class="product-card product-card--discount">
+<span class="product-card__badge product-card__badge--sale">Скидка</span>
+<img alt="Чизкейк" class="product-card__image" height="240" loading="lazy" sizes="(max-width: 600px) 100vw, (max-width: 1023px) 50vw, 800px" src="images/cheesecake.jpg" srcset="images/cheesecake-480.webp 480w" width="320"/>
+<p class="product-card__category">Десерты</p>
+<h3 class="product-card__title">Чизкейк</h3>
+<p class="product-card__description">Нежный десерт с сырным кремом.</p>
+<p class="product-card__meta">Штучный товар</p>
+<p class="product-card__price"><s class="product-card__old-price">270 ₽</s> 230 ₽</p>
+<a class="button button--secondary product-card__button" href="product.html">Подробнее</a>
+</article>
+</div>
+</section>
+</section>
+</main>
+<!-- Подвал сайта -->
+<footer class="site-footer">
+<div class="site-footer__inner">
+<div class="site-footer__about">
+<p class="site-footer__brand">Coffee Street Bar</p>
+<p class="site-footer__text">Кофе, чай, лимонады и свежая выпечка — каждый день.</p>
+</div>
+<nav aria-label="Разделы главной страницы" class="site-footer__nav">
+<a class="site-footer__link" href="index.html#promos">Акции</a>
+<a class="site-footer__link" href="index.html#popular">Популярное</a>
+<a class="site-footer__link" href="index.html#loyalty">Бонусы</a>
+<a class="site-footer__link" href="index.html#faq">Вопросы</a>
+</nav>
+<p class="site-footer__copy">
+        © 2026 Coffee Street Bar — учебный проект. Дисциплина: Фронтенд и бэкенд разработка.
+      </p>
+</div>
+</footer>
+<!-- Кнопка «Наверх»: position: fixed — всегда в правом нижнем углу -->
+<a aria-label="Вернуться в начало страницы" class="to-top" href="#">↑</a>
+</body>
+</html>

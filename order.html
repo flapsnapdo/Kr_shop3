@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Предзаказ в Coffee Street Bar: выберите напиток, размер, кофейню и время — заберёте без очереди." name="description"/>
+<title>Предзаказ — Coffee Street Bar</title>
+<link href="images/logo.png" rel="icon" type="image/png"/>
+
+<script defer="" src="js/main.js"></script>
+<link href="css/style.css" rel="stylesheet"/><link href="css/responsive.css" rel="stylesheet"/></head>
+<body><a class="skip-link" href="#main-content">Перейти к основному содержимому</a>
+<!-- Шапка: position: sticky — остаётся вверху при прокрутке -->
+<header class="site-header">
+<div class="site-header__inner">
+<a class="site-header__logo" href="index.html">
+<img alt="Логотип Coffee Street Bar" class="site-header__logo-image" height="48" src="images/logo.png" width="48"/>
+<span class="site-header__logo-text">Coffee<br/>Street Bar</span>
+</a>
+<button aria-controls="primary-navigation" aria-expanded="false" class="menu-toggle" type="button">Меню</button><nav aria-label="Основная навигация" class="site-nav site-nav--collapsible" id="primary-navigation">
+<ul class="site-nav__list">
+<li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
+<li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Меню</a></li>
+<li class="site-nav__item"><a class="site-nav__link" href="product.html">Напиток дня</a></li>
+<li class="site-nav__item"><a aria-current="page" class="site-nav__link site-nav__link--active" href="order.html">Предзаказ</a></li>
+<li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Кофейни</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main-content" tabindex="-1">
+<!-- Хлебные крошки -->
+<nav aria-label="Хлебные крошки" class="breadcrumbs">
+<ol class="breadcrumbs__list">
+<li class="breadcrumbs__item"><a class="breadcrumbs__link" href="index.html">Главная</a></li>
+<li class="breadcrumbs__item"><span aria-current="page" class="breadcrumbs__current">Предзаказ</span></li>
+</ol>
+</nav>
+<section class="section order-page">
+<h1 class="section__title">Предзаказ</h1>
+<p class="section__text">
+        Выберите напиток и время — бариста приготовит заказ к вашему приходу. Оплата в кофейне.
+      </p>
+<form action="#" class="order-form order-form--page" id="order-page-form" method="post" novalidate="">
+<fieldset class="order-form__group">
+<legend class="order-form__legend">Заказ</legend>
+<div class="order-form__field">
+<label class="order-form__label" for="page-product">Позиция из меню</label>
+<select class="order-form__select" id="page-product" name="product" required="">
+<option value="">Выберите позицию</option>
+<option value="cappuccino">Капучино</option>
+<option value="latte">Латте</option>
+<option value="americano">Американо</option>
+<option value="matcha">Матча латте</option>
+<option value="lemonade">Лимонад клубничный</option>
+<option value="croissant">Круассан</option>
+<option value="cheesecake">Чизкейк</option>
+</select>
+</div>
+<div class="order-form__row">
+<div class="order-form__field">
+<label class="order-form__label" for="page-size">Размер</label>
+<select class="order-form__select" id="page-size" name="size">
+<option value="S">S — 300 мл</option>
+<option value="M">M — 400 мл</option>
+<option value="L">L — 600 мл</option>
+</select>
+</div>
+<div class="order-form__field">
+<label class="order-form__label" for="page-milk">Молоко</label>
+<select class="order-form__select" id="page-milk" name="milk">
+<option value="regular">Обычное</option>
+<option value="oat">Овсяное (+40 ₽)</option>
+<option value="almond">Миндальное (+40 ₽)</option>
+<option value="lactose-free">Безлактозное (+40 ₽)</option>
+</select>
+</div>
+</div>
+</fieldset>
+<fieldset class="order-form__group">
+<legend class="order-form__legend">Где и когда</legend>
+<div class="order-form__field">
+<label class="order-form__label" for="page-shop">Кофейня</label>
+<select class="order-form__select" id="page-shop" name="shop" required="">
+<option value="">Выберите кофейню</option>
+<option value="arbat">Москва, Арбат, 12</option>
+<option value="shamil">Махачкала, улица Имама Шамиля 13В</option>
+</select>
+</div>
+<div class="order-form__row">
+<div class="order-form__field">
+<label class="order-form__label" for="page-date">Дата</label>
+<input class="order-form__input" id="page-date" name="date" required="" type="date"/>
+</div>
+<div class="order-form__field">
+<label class="order-form__label" for="page-time">Время</label>
+<input class="order-form__input" id="page-time" max="22:30" min="08:00" name="time" required="" type="time"/>
+</div>
+</div>
+</fieldset>
+<fieldset class="order-form__group">
+<legend class="order-form__legend">Контакты</legend>
+<div class="order-form__field">
+<label class="order-form__label" for="page-name">Имя</label>
+<input autocomplete="given-name" class="order-form__input" id="page-name" minlength="2" name="name" placeholder="Введите ваше имя" required="" type="text"/>
+</div>
+<div class="order-form__row">
+<div class="order-form__field">
+<label class="order-form__label" for="page-email">E-mail</label>
+<input autocomplete="email" class="order-form__input" id="page-email" name="email" placeholder="example@mail.ru" required="" type="email"/>
+</div>
+<div class="order-form__field">
+<label class="order-form__label" for="page-phone">Телефон</label>
+<input class="order-form__input" id="page-phone" inputmode="tel" name="phone" pattern="^\+7 \(\d{3}\) \d{3}-\d{2}-\d{2}$" placeholder="+7 (900) 000-00-00" required="" type="tel"/>
+<small class="order-form__hint">Формат: +7 (900) 000-00-00</small>
+</div>
+</div>
+<div class="order-form__field">
+<label class="order-form__label" for="page-comment">Комментарий</label>
+<textarea class="order-form__textarea" id="page-comment" name="comment" placeholder="Например, без сахара или с сиропом" rows="3"></textarea>
+</div>
+</fieldset>
+<div class="order-form__field">
+<label class="order-form__checkbox-label" for="page-agreement">
+<input class="order-form__checkbox" id="page-agreement" name="agreement" required="" type="checkbox"/>
+            Я согласен на обработку данных
+          </label>
+</div>
+<div class="order-form__actions">
+<button class="button button--primary" type="submit">Отправить заказ</button>
+<button class="button button--secondary" type="reset">Очистить</button>
+</div>
+</form>
+<p class="success-message" hidden="" id="order-page-success" role="status">
+        Заказ принят! Ждём вас в кофейне к выбранному времени.
+      </p>
+</section>
+</main>
+<!-- Подвал сайта -->
+<footer class="site-footer">
+<div class="site-footer__inner">
+<div class="site-footer__about">
+<p class="site-footer__brand">Coffee Street Bar</p>
+<p class="site-footer__text">Кофе, чай, лимонады и свежая выпечка — каждый день.</p>
+</div>
+<nav aria-label="Разделы главной страницы" class="site-footer__nav">
+<a class="site-footer__link" href="index.html#promos">Акции</a>
+<a class="site-footer__link" href="index.html#popular">Популярное</a>
+<a class="site-footer__link" href="index.html#loyalty">Бонусы</a>
+<a class="site-footer__link" href="index.html#faq">Вопросы</a>
+</nav>
+<p class="site-footer__copy">
+        © 2026 Coffee Street Bar — учебный проект. Дисциплина: Фронтенд и бэкенд разработка.
+      </p>
+</div>
+</footer>
+<!-- Кнопка «Наверх»: position: fixed — всегда в правом нижнем углу -->
+<a aria-label="Вернуться в начало страницы" class="to-top" href="#">↑</a>
+</body>
+</html>
